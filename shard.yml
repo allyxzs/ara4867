@@ -1,0 +1,10 @@
+name: ara4867
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Fashion Accessories Chronicler — fashion accessories chronicler with timeline, milestones, notes and retrospective (ARA 4867, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4867:
+    main: src/main.cr
